@@ -151,7 +151,7 @@ git clone https://github.com/Jopyth/MMM-Remote-Control
 for d in MMM-*/; do [ -f "$d/package.json" ] && (cd "$d" && npm install); done
 ```
 
-**Patch `MMM-APOD` first.** NASA retired the `api.nasa.gov/planetary/apod` endpoint that `MMM-APOD` uses (it now returns an error), so the upstream module cannot load pictures. `patches/MMM-APOD-nasa-science-api.patch` in this repository switches it to NASA's `science.nasa.gov` endpoint, which needs no API key. It was written against upstream commit `3599a41`, so check that commit out and apply the patch (use the real path to your copy of this repository):
+**Patch `MMM-APOD` first.** NASA retired the `api.nasa.gov/planetary/apod` endpoint that `MMM-APOD` uses (it now returns an error), so the upstream module cannot load pictures. `patches/MMM-APOD-nasa-science-api.patch` in this repository switches it to NASA's `science.nasa.gov` endpoint, which needs no API key. It was written against upstream commit `3599a41`, so check that commit out and apply the patch (the commands below download the patch for you):
 
 ```bash
 cd ~/MagicMirror/modules/MMM-APOD
