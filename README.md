@@ -156,7 +156,8 @@ for d in MMM-*/; do [ -f "$d/package.json" ] && (cd "$d" && npm install); done
 ```bash
 cd ~/MagicMirror/modules/MMM-APOD
 git checkout 3599a41
-git apply /path/to/this/repo/patches/MMM-APOD-nasa-science-api.patch
+wget -O /tmp/apod.patch https://raw.githubusercontent.com/cflanag/Orangepi-3-LTS-MagicMirror2/main/patches/MMM-APOD-nasa-science-api.patch
+git apply /tmp/apod.patch
 ```
 
 Do this before making the `MMM-APOD2` copy below, so the copy carries the fix.
