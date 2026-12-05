@@ -268,7 +268,8 @@ systemctl status magicmirror.service
 
    If these are smaller than the screen, the mirror fills only part of it, with the bare X background showing on the right and bottom. `dietpi-config` display settings do not change this window size.
 
-3. Chromium can start before the MagicMirror server is ready and show an error page. Make the autostart script wait for the server. Edit `/var/lib/dietpi/dietpi-software/installed/chromium-autostart.sh` and add this **before** the line that launches Chromium:
+3. Chromium can start before the MagicMirror server is ready and show an error page. Make the autostart script wait for the server. Edit `/var/lib/dietpi/dietpi-software/installed/chromium-autostart.sh` and add this **before** the line that launches Chromium: exec "$STARTX" /usr/bin/chromium $CHROMIUM_OPTS "${URL:-https://dietpi.com/}"
+
 
    ```bash
    until curl -sf http://localhost:8080 >/dev/null; do sleep 2; done
