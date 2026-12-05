@@ -249,7 +249,7 @@ systemctl status magicmirror.service
 1. Select the kiosk autostart and make sure the auto-login user is `dietpi`:
 
    ```bash
-   sudo dietpi-autostart      # choose "Chromium" (kiosk)
+   sudo dietpi-autostart      # choose "Chromium" (Dedicated use without desktop)
    ```
 
 2. Set the page it opens and the window size. First find the resolution X is really using (X runs as `dietpi`, so run `xrandr` as that user; the line marked `*` is the active mode):
