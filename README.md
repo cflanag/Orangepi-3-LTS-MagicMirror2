@@ -183,7 +183,7 @@ initialLoadDelay: 10000,
 
 ### Configure MagicMirror
 
-Edit `config/config.js`. A complete working example is in `config/config.js.example`: copy it over `config/config.js` and change the `CHANGE:` placeholders (latitude, longitude, UTC offset). The settings that matter for a mirror that is only viewed on the Pi itself:
+Edit `config/config.js`. A complete working example is in `config/config.js.example`: copy it over `config/config.js` and change the `CHANGE:` placeholders (latitude, longitude, UTC offset) in modules MMM-MoonPhase and MMM-Weather. The settings that matter for a mirror that is only viewed on the Pi itself:
 
 ```js
 let config = {
